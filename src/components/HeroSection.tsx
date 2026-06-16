@@ -13,8 +13,8 @@ const heroBrands = [
 export const HeroSection = () => {
   return (
     <section className="flex-1 px-6 pt-20 pb-6 flex items-end">
-      <div 
-        className="relative w-full rounded-2xl overflow-hidden" 
+      <div
+        className="relative w-full rounded-2xl overflow-hidden"
         style={{ height: 'calc(100vh - 96px)' }}
       >
         {/* Background Video */}
@@ -28,16 +28,16 @@ export const HeroSection = () => {
         />
 
         {/* Content Overlay */}
-        <div className="relative z-10 flex flex-col items-start justify-start h-full p-12 pt-36">
-          <h1 
+        <div className="relative z-10 flex flex-col items-start justify-start h-full p-6 md:p-12 pt-20 md:pt-36 hero-overlay">
+          <h1
             className="text-black text-5xl md:text-6xl font-medium leading-tight max-w-xl mb-4 tracking-tight"
             style={{ letterSpacing: '-0.04em' }}
           >
             Your Wealth<br />Works
           </h1>
-          
-          <p 
-            className="text-black/70 text-base md:text-lg max-w-md mb-8 leading-relaxed font-sans"
+
+          <p
+            className="text-black/70 text-base md:text-lg max-w-md mb-8 leading-relaxed font-sans hero-p"
             style={{ fontFamily: "'Inter', ui-sans-serif, system-ui, sans-serif" }}
           >
             An automated, reward-powered digital dollar built for native passive earnings and effortless connection into DeFi.
@@ -51,7 +51,7 @@ export const HeroSection = () => {
           </button>
 
           {/* Brand Marquee */}
-          <div className="mt-24 w-full max-w-md overflow-hidden">
+          <div className="mt-12 md:mt-24 w-full max-w-md overflow-hidden hero-marquee-container">
             <div className="marquee-track">
               {/* First iteration */}
               {heroBrands.map((brand, idx) => (

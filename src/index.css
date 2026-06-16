@@ -53,3 +53,39 @@ html, body {
   width: max-content;
   animation: backers-marquee 30s linear infinite;
 }
+
+/* Height-based media queries for responsive hero overlay layout */
+@media (max-height: 850px) {
+  .hero-overlay {
+    padding-top: 6rem !important;
+  }
+  .hero-marquee-container {
+    margin-top: 3rem !important;
+  }
+}
+
+@media (max-height: 720px) {
+  .hero-overlay {
+    padding-top: 4rem !important;
+    padding-bottom: 1rem !important;
+  }
+  .hero-marquee-container {
+    margin-top: 2rem !important;
+  }
+  .hero-p {
+    margin-bottom: 1.5rem !important;
+  }
+}
+
+@media (max-height: 600px) {
+  .hero-overlay {
+    padding-top: 2rem !important;
+    padding-bottom: 0.5rem !important;
+  }
+  .hero-marquee-container {
+    margin-top: 1rem !important;
+  }
+  .hero-p {
+    margin-bottom: 1rem !important;
+  }
+}
